@@ -1,0 +1,29 @@
+body{
+    background-image: url('logo viriya.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: contain;
+    background-position: center;
+}
+
+.container::before{
+    box-shadow: inset 0 0 200px rgba( 255, 255, 255 .5);
+    backdrop-filter: blur(100px);
+}
+
+center{
+    width: 850px;
+    mix-blend-mode: multiply;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    position: top;
+    
+}
+
+p{
+    font-size: 25px;
+    color: black;
+}
+
